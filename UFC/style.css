@@ -1,0 +1,9 @@
+@charset "utf-8";
+.carousel-inner .carousel-item.active .d-block.mx-auto.img-fluid {
+    background-color: #040000;
+}
+body  {
+    background-color: #121D22;
+}
+body p {
+}
